@@ -65,6 +65,7 @@
   * [Sidebery](https://addons.mozilla.org/en-US/firefox/addon/sidebery/): vertical tabs tree and bookmarks in sidebar with advanced containers configuration, grouping and many other features.
   * [Markdown here](https://markdown-here.com/) (plugin for FireFox)
   * [Dark reader](https://darkreader.org/) (plugin for FireFox)
+* [Terminal trove](https://terminaltrove.com): awesome collection of command-line tools.
 
 ## File sharing
 
