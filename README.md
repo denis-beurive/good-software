@@ -66,6 +66,7 @@
   * [Markdown here](https://markdown-here.com/) (plugin for FireFox)
   * [Dark reader](https://darkreader.org/) (plugin for FireFox)
 * [Terminal trove](https://terminaltrove.com): awesome collection of command-line tools.
+* [Binary Eye](https://github.com/markusfisch/BinaryEye): maybe the best QR code reader for Androïd.
 
 ## File sharing
 
